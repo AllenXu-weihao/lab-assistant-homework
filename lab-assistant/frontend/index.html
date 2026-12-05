@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>校园实验室助手</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2312382c'/%3E%3Crect x='3' y='3' width='10' height='10' fill='none' stroke='%23d7efe4' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <section id="login-view" class="screen">
+        <header class="topbar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">LAB</span>
+            <div>
+              <strong>校园实验室助手</strong>
+              <span>登录工作台</span>
+            </div>
+          </div>
+          <p class="topbar-note">接口代理到 127.0.0.1:8080</p>
+        </header>
+        <div class="login-layout">
+          <form id="login-form" class="panel">
+            <header class="panel-head">账号登录</header>
+            <div class="panel-body stack">
+              <label>
+                账号
+                <input id="username" name="username" autocomplete="username" required />
+              </label>
+              <label>
+                密码
+                <input id="password" name="password" type="password" autocomplete="current-password" required />
+              </label>
+              <p id="login-error" class="error" hidden></p>
+              <button id="login-btn" type="submit">登录</button>
+              <div class="preset">
+                <span>预置账号</span>
+                <button id="fill-student" type="button" class="secondary">填入 student01 / Lab@123456</button>
+                <button id="fill-admin" type="button" class="secondary">填入 admin01 / Lab@123456</button>
+              </div>
+            </div>
+          </form>
+          <aside class="panel">
+            <header class="panel-head">一次走完</header>
+            <ol class="steps">
+              <li>用学生或管理员账号登录。登录后会读取当前用户和我的预约。</li>
+              <li>在对话里提问。若对话接口返回 404 或 501，仍可用三个按钮继续。</li>
+              <li>查下一个工作日 14:00 的空位，或准备 LAB-A301、1 小时、1 人的预约草案。</li>
+              <li>在中间卡片核对实验室、开始、结束、人数和失效时间，再点确认。</li>
+              <li>确认成功后，右侧预约列表会刷新。管理员还可以重建知识库索引。</li>
+            </ol>
+          </aside>
+        </div>
+      </section>
+
+      <section id="app-view" class="screen is-hidden">
+        <header class="topbar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">LAB</span>
+            <div>
+              <strong>校园实验室助手</strong>
+              <span>预约工作台</span>
+            </div>
+          </div>
+          <div class="identity">
+            <strong id="who">—</strong>
+            <span id="training"></span>
+          </div>
+          <div class="top-actions">
+            <div id="admin-tools" hidden>
+              <button id="reindex-btn" type="button" class="secondary">重建知识库索引</button>
+              <p id="reindex-status" class="reindex-status" aria-live="polite"></p>
+              <p id="doc-list" class="reindex-status"></p>
+            </div>
+            <button id="logout-btn" type="button" class="secondary">退出</button>
+          </div>
+        </header>
+        <p id="notice" class="notice" hidden></p>
+        <main class="workbench">
+          <section class="panel chat-panel">
+            <header class="panel-head">
+              <span>对话</span>
+              <span id="slot-hint" class="hint"></span>
+            </header>
+            <div id="chat-log" class="panel-body log" aria-live="polite"></div>
+            <form id="chat-form" class="composer">
+              <label class="sr-only" for="chat-input">消息</label>
+              <textarea id="chat-input" rows="2" placeholder="询问规定，或说明要预约的实验室和时间"></textarea>
+              <button id="send-btn" type="submit">发送</button>
+            </form>
+            <div class="shortcuts">
+              <p id="shortcut-title">快捷操作</p>
+              <button id="btn-available" type="button" class="secondary">查下一个工作日 14:00 空位</button>
+              <button id="btn-prepare" type="button" class="secondary">准备预约 LAB-A301 下一个工作日 14:00 1 小时 1 人</button>
+              <button id="btn-refresh" type="button" class="secondary">刷新我的预约</button>
+            </div>
+            <form id="repair-form" class="composer repair-form">
+              <label class="sr-only" for="repair-lab">报修实验室</label>
+              <select id="repair-lab">
+                <option value="LAB-A301">LAB-A301 软件工程</option>
+                <option value="LAB-B402">LAB-B402 人工智能</option>
+                <option value="LAB-C205">LAB-C205 嵌入式</option>
+              </select>
+              <label class="sr-only" for="repair-text">故障现象</label>
+              <input id="repair-text" placeholder="故障现象，例如示波器冒烟，已断电" />
+              <button id="repair-btn" type="submit" class="secondary">准备报修</button>
+            </form>
+            <form id="plan-form" class="composer plan-form">
+              <p class="hint">跨院系实验方案。挂在已确认的整间预约上，开始前两天交给组内工程师。</p>
+              <input id="plan-no" placeholder="预约编号，例如 RSV…" />
+              <input id="plan-dept" placeholder="来访院系或课题组" />
+              <input id="plan-gear" placeholder="要用的设备" />
+              <input id="plan-principle" placeholder="实验原理" />
+              <input id="plan-steps" placeholder="实验步骤" />
+              <button type="submit" class="secondary">准备实验方案</button>
+            </form>
+            <form id="result-form" class="composer plan-form">
+              <p class="hint">做完实验或分析后写在这里。确认后本机留一份；配了私有 GitHub 会 push，对方同步后看到同一份。</p>
+              <input id="result-no" placeholder="同一条预约编号" />
+              <input id="result-title" placeholder="结果标题" />
+              <input id="result-summary" placeholder="双方要一起看的结果说明" />
+              <button type="submit" class="secondary">准备结果说明</button>
+            </form>
+            <div class="composer plan-form">
+              <button id="record-sync" type="button" class="secondary">同步私有仓库</button>
+              <button id="record-load" type="button" class="secondary">查看这条预约的记录</button>
+              <p id="record-sync-note" class="hint"></p>
+              <div id="record-view" class="stack"></div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <header class="panel-head">
+              <span>待确认</span>
+              <span id="draft-count" class="hint">0</span>
+            </header>
+            <div id="draft-list" class="panel-body stack"></div>
+          </section>
+
+          <section class="panel">
+            <header class="panel-head">
+              <span>我的预约</span>
+              <span id="reservation-meta" class="hint"></span>
+            </header>
+            <div id="reservation-list" class="panel-body stack"></div>
+            <div id="engineer-panel" class="panel-body stack" hidden>
+              <p class="hint">待做实验。来访同学确认方案后出现在这里。对方 push 的分析，点「同步私有仓库」后再按预约编号查看。</p>
+              <div id="engineer-list" class="stack"></div>
+            </div>
+          </section>
+        </main>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

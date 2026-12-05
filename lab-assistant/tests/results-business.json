@@ -1,0 +1,80 @@
+{
+    "at":  "2026-12-05T01:46:46",
+    "results":  [
+                    {
+                        "name":  "untrained-b402",
+                        "ok":  true,
+                        "detail":  "TRAINING_REQUIRED"
+                    },
+                    {
+                        "name":  "duration-4",
+                        "ok":  true,
+                        "detail":  "INVALID_DURATION"
+                    },
+                    {
+                        "name":  "capacity-31",
+                        "ok":  true,
+                        "detail":  "CAPACITY_EXCEEDED"
+                    },
+                    {
+                        "name":  "saturday",
+                        "ok":  true,
+                        "detail":  "NOT_WEEKDAY"
+                    },
+                    {
+                        "name":  "outside-hours",
+                        "ok":  true,
+                        "detail":  "OUTSIDE_OPEN_HOURS"
+                    },
+                    {
+                        "name":  "cross-user-list",
+                        "ok":  true,
+                        "detail":  "hidden"
+                    },
+                    {
+                        "name":  "cross-user-cancel",
+                        "ok":  true,
+                        "detail":  "FORBIDDEN"
+                    },
+                    {
+                        "name":  "quota-two",
+                        "ok":  true,
+                        "detail":  "third=RESERVATION_QUOTA_EXCEEDED"
+                    },
+                    {
+                        "name":  "old-draft-invalid",
+                        "ok":  true,
+                        "detail":  "DRAFT_EXPIRED"
+                    },
+                    {
+                        "name":  "draft-missing",
+                        "ok":  true,
+                        "detail":  "DRAFT_EXPIRED"
+                    },
+                    {
+                        "name":  "confirm-five",
+                        "ok":  true,
+                        "detail":  "RSV20261208000005"
+                    },
+                    {
+                        "name":  "confirm-after-taken",
+                        "ok":  false,
+                        "detail":  ""
+                    },
+                    {
+                        "name":  "repair-draft",
+                        "ok":  true,
+                        "detail":  "OK"
+                    },
+                    {
+                        "name":  "concurrent-20",
+                        "ok":  true,
+                        "detail":  "ok=1 conflict=19 slots=1"
+                    },
+                    {
+                        "name":  "same-user-concurrent-cap",
+                        "ok":  false,
+                        "detail":  "ok=1 quota=0"
+                    }
+                ]
+}

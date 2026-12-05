@@ -1,0 +1,8 @@
+lab-assistant/backend/data/
+lab-assistant/backend/target/
+lab-assistant/frontend/node_modules/
+lab-assistant/frontend/dist/
+lab-assistant/deploy/results.local.ps1
+lab-assistant/tests/restart-backend.ps1
+.idea/
+*.iml

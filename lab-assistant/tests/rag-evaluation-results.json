@@ -1,0 +1,918 @@
+{
+    "at":  "2026-12-05T01:52:32",
+    "embedModel":  "text-embedding-v3",
+    "documents":  [
+                      {
+                          "doc":  "DOC-AI",
+                          "version":  "v1.0",
+                          "publish":  "PUBLISHED",
+                          "index":  "INDEXED",
+                          "chunks":  4
+                      },
+                      {
+                          "doc":  "DOC-EMB",
+                          "version":  "v1.0",
+                          "publish":  "PUBLISHED",
+                          "index":  "INDEXED",
+                          "chunks":  3
+                      },
+                      {
+                          "doc":  "DOC-FAQ",
+                          "version":  "v1.0",
+                          "publish":  "PUBLISHED",
+                          "index":  "INDEXED",
+                          "chunks":  4
+                      },
+                      {
+                          "doc":  "DOC-RULE",
+                          "version":  "v0.9",
+                          "publish":  "DISABLED",
+                          "index":  "PENDING",
+                          "chunks":  1
+                      },
+                      {
+                          "doc":  "DOC-RULE",
+                          "version":  "v1.0",
+                          "publish":  "PUBLISHED",
+                          "index":  "INDEXED",
+                          "chunks":  5
+                      },
+                      {
+                          "doc":  "DOC-SE",
+                          "version":  "v1.0",
+                          "publish":  "PUBLISHED",
+                          "index":  "INDEXED",
+                          "chunks":  4
+                      }
+                  ],
+    "byK":  [
+                {
+                    "k":  4,
+                    "hit":  22,
+                    "hitTotal":  22,
+                    "cover":  2,
+                    "coverTotal":  3,
+                    "retired":  2,
+                    "retiredTotal":  2,
+                    "disabledVersionInHits":  0,
+                    "medianMs":  94.1,
+                    "p95Ms":  225.6,
+                    "rows":  [
+                                 {
+                                     "id":  "q01",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.737,
+                                     "ms":  211.8,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q02",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.732,
+                                     "ms":  93.2,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-RULE:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q03",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.555,
+                                     "ms":  223,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q04",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.678,
+                                     "ms":  92.7,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-RULE:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q05",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.731,
+                                     "ms":  206.4,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q06",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.739,
+                                     "ms":  91.1,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q07",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.721,
+                                     "ms":  87.7,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q08",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.596,
+                                     "ms":  88.9,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-AI:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q09",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.712,
+                                     "ms":  273.8,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-RULE:v1.0:005"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q10",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.74,
+                                     "ms":  87.7,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q11",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.66,
+                                     "ms":  87.2,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-AI:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q12",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.664,
+                                     "ms":  180.5,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-AI:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q13",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.739,
+                                     "ms":  95.9,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-SE:v1.0:003",
+                                                    "DOC-SE:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q14",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.82,
+                                     "ms":  94.1,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-EMB:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q15",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.782,
+                                     "ms":  225.6,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-SE:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q16",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.715,
+                                     "ms":  88.1,
+                                     "chunks":  [
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-SE:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q17",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.8,
+                                     "ms":  86,
+                                     "chunks":  [
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-EMB:v1.0:002",
+                                                    "DOC-FAQ:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q18",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.656,
+                                     "ms":  88.6,
+                                     "chunks":  [
+                                                    "DOC-EMB:v1.0:002",
+                                                    "DOC-EMB:v1.0:003",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-EMB:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q19",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.744,
+                                     "ms":  195.9,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-AI:v1.0:003",
+                                                    "DOC-AI:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q20",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.78,
+                                     "ms":  207.1,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:003",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q21",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.831,
+                                     "ms":  245.1,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-AI:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q22",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.718,
+                                     "ms":  96.1,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:004",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-AI:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q23",
+                                     "kind":  "cover",
+                                     "pass":  true,
+                                     "topScore":  0.814,
+                                     "ms":  82.7,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-SE:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q24",
+                                     "kind":  "cover",
+                                     "pass":  true,
+                                     "topScore":  0.8,
+                                     "ms":  87.7,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q25",
+                                     "kind":  "cover",
+                                     "pass":  false,
+                                     "topScore":  0.762,
+                                     "ms":  89.6,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-SE:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q26",
+                                     "kind":  "refuse",
+                                     "pass":  true,
+                                     "topScore":  0.613,
+                                     "ms":  88.7,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-EMB:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q27",
+                                     "kind":  "refuse",
+                                     "pass":  true,
+                                     "topScore":  0.558,
+                                     "ms":  94.1,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-SE:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q28",
+                                     "kind":  "refuse",
+                                     "pass":  true,
+                                     "topScore":  0.553,
+                                     "ms":  109.1,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-SE:v1.0:004",
+                                                    "DOC-RULE:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q29",
+                                     "kind":  "retired",
+                                     "pass":  true,
+                                     "topScore":  0.563,
+                                     "ms":  89.8,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q30",
+                                     "kind":  "retired",
+                                     "pass":  true,
+                                     "topScore":  0.745,
+                                     "ms":  219.1,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-RULE:v1.0:002"
+                                                ]
+                                 }
+                             ]
+                },
+                {
+                    "k":  6,
+                    "hit":  22,
+                    "hitTotal":  22,
+                    "cover":  3,
+                    "coverTotal":  3,
+                    "retired":  2,
+                    "retiredTotal":  2,
+                    "disabledVersionInHits":  0,
+                    "medianMs":  181.1,
+                    "p95Ms":  213.4,
+                    "rows":  [
+                                 {
+                                     "id":  "q01",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.737,
+                                     "ms":  90.3,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-FAQ:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q02",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.732,
+                                     "ms":  178.9,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-RULE:v1.0:005"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q03",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.555,
+                                     "ms":  221.9,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-RULE:v1.0:003",
+                                                    "DOC-AI:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q04",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.678,
+                                     "ms":  201.6,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q05",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.731,
+                                     "ms":  206.9,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-AI:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q06",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.739,
+                                     "ms":  93,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-RULE:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q07",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.721,
+                                     "ms":  102.1,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q08",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.596,
+                                     "ms":  95.4,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q09",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.712,
+                                     "ms":  101.6,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-RULE:v1.0:003",
+                                                    "DOC-FAQ:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q10",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.74,
+                                     "ms":  189,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q11",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.66,
+                                     "ms":  181.1,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-AI:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q12",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.664,
+                                     "ms":  204.6,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-FAQ:v1.0:003",
+                                                    "DOC-FAQ:v1.0:002",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-RULE:v1.0:003",
+                                                    "DOC-RULE:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q13",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.739,
+                                     "ms":  92.6,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-SE:v1.0:003",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-EMB:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q14",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.82,
+                                     "ms":  193.9,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-SE:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q15",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.782,
+                                     "ms":  89.9,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-SE:v1.0:003",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q16",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.715,
+                                     "ms":  207.1,
+                                     "chunks":  [
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-AI:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q17",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.8,
+                                     "ms":  201.6,
+                                     "chunks":  [
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-EMB:v1.0:002",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q18",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.656,
+                                     "ms":  213.4,
+                                     "chunks":  [
+                                                    "DOC-EMB:v1.0:002",
+                                                    "DOC-EMB:v1.0:003",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-SE:v1.0:004",
+                                                    "DOC-RULE:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q19",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.744,
+                                     "ms":  207.8,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-AI:v1.0:003",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-EMB:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q20",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.78,
+                                     "ms":  94,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:003",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-AI:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q21",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.831,
+                                     "ms":  87.5,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-AI:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q22",
+                                     "kind":  "hit",
+                                     "pass":  true,
+                                     "topScore":  0.718,
+                                     "ms":  220.5,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:004",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-AI:v1.0:003",
+                                                    "DOC-SE:v1.0:003",
+                                                    "DOC-FAQ:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q23",
+                                     "kind":  "cover",
+                                     "pass":  true,
+                                     "topScore":  0.814,
+                                     "ms":  190.9,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-SE:v1.0:003",
+                                                    "DOC-AI:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q24",
+                                     "kind":  "cover",
+                                     "pass":  true,
+                                     "topScore":  0.8,
+                                     "ms":  183.9,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-EMB:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q25",
+                                     "kind":  "cover",
+                                     "pass":  true,
+                                     "topScore":  0.762,
+                                     "ms":  187.3,
+                                     "chunks":  [
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-AI:v1.0:002",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-AI:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q26",
+                                     "kind":  "refuse",
+                                     "pass":  true,
+                                     "topScore":  0.613,
+                                     "ms":  116.1,
+                                     "chunks":  [
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:002"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q27",
+                                     "kind":  "refuse",
+                                     "pass":  true,
+                                     "topScore":  0.558,
+                                     "ms":  93.3,
+                                     "chunks":  [
+                                                    "DOC-AI:v1.0:001",
+                                                    "DOC-EMB:v1.0:001",
+                                                    "DOC-AI:v1.0:004",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-SE:v1.0:002",
+                                                    "DOC-EMB:v1.0:003"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q28",
+                                     "kind":  "refuse",
+                                     "pass":  true,
+                                     "topScore":  0.553,
+                                     "ms":  87.4,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-SE:v1.0:004",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:004"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q29",
+                                     "kind":  "retired",
+                                     "pass":  true,
+                                     "topScore":  0.563,
+                                     "ms":  91.4,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:004",
+                                                    "DOC-SE:v1.0:001",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-EMB:v1.0:001"
+                                                ]
+                                 },
+                                 {
+                                     "id":  "q30",
+                                     "kind":  "retired",
+                                     "pass":  true,
+                                     "topScore":  0.745,
+                                     "ms":  84.2,
+                                     "chunks":  [
+                                                    "DOC-FAQ:v1.0:001",
+                                                    "DOC-RULE:v1.0:001",
+                                                    "DOC-RULE:v1.0:004",
+                                                    "DOC-RULE:v1.0:002",
+                                                    "DOC-RULE:v1.0:005",
+                                                    "DOC-FAQ:v1.0:003"
+                                                ]
+                                 }
+                             ]
+                }
+            ]
+}

@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-05",
+  "note": "业务脚本首次 13 通过、2 失败。下面两项是失败之后的补测，不改写 results-business.json。",
+  "confirm-after-taken": {
+    "users": ["load03", "load04"],
+    "slot": "LAB-A301 2026-12-09T16:00:00",
+    "winner": "OK",
+    "late": "RESERVATION_CONFLICT",
+    "lateStatus": 409
+  },
+  "same-user-concurrent-cap": {
+    "user": "loadrace3",
+    "slots": ["LAB-C205 2026-12-11T09:00:00", "LAB-C205 2026-12-11T10:00:00", "LAB-C205 2026-12-11T11:00:00"],
+    "codes": ["OK", "OK", "RESERVATION_QUOTA_EXCEEDED"]
+  }
+}

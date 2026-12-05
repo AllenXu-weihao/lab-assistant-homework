@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: lab-assistant
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/lab_assistant?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: ${DB_USERNAME:lab}
+    password: ${DB_PASSWORD:labpass}
+    hikari:
+      maximum-pool-size: 10
+
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      timeout: 2s
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+
+server:
+  port: 8080
+
+lab:
+  knowledge-dir: ${LAB_KNOWLEDGE_DIR:../knowledge}
+  vector-store: data/vector-store-p1.json
+  results-dir: data/results
+  results-git-remote: ${LAB_RESULTS_GIT_REMOTE:}
+  results-git-branch: ${LAB_RESULTS_GIT_BRANCH:main}

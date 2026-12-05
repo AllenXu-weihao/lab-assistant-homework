@@ -1,0 +1,25 @@
+这一文件夹是交作业的冻结版本。知识图谱和自进化做在桌面的「实验室助手」，不要把那边的改动覆盖回来。
+
+这一文件夹是交作业的冻结版本。知识图谱和自进化做在桌面的「实验室助手」，不要把那边的改动覆盖回来。
+
+换一台 Windows 电脑：先双击 检查并部署.bat。选 1 只检查 JDK、Maven、MySQL、Redis、Node；选 2 在检查通过后建库并启动。说明在 lab-assistant\docs\跨电脑部署.md。脚本不下载这些软件，也不删除已有预约。
+
+下次在这台电脑冷启动：双击本文件夹里的 冷启动.bat。
+
+不要双击 冷启动.ps1，那个只会用记事本打开。
+lab-assistant 里面也有一份 冷启动.bat，两处效果一样。
+
+窗口会问百炼地址和密钥。只演示预约就一路回车。密钥不显示，也不写进文件。
+然后自动检查 MySQL 3306、Redis 6379、后端 8080、前端 5173，缺哪个启动哪个。
+浏览器打开 http://127.0.0.1:5173/
+账号都是 Lab@123456。student01 已通过培训，student02 未通过，admin01 是管理员。
+要制度问答时，用 admin01 登录，点「重建知识库索引」。
+
+8080 上还有旧后端时，先关掉再双击。这一条只停后端：
+
+$hit = Get-NetTCPConnection -LocalPort 8080 -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
+if ($hit) { Stop-Process -Id $hit.OwningProcess -Force }
+
+代码在 lab-assistant。实验数字见 lab-assistant\docs\report.md。架构和接口见 docs\design.md、docs\api.md。
+跨院系实验方案和结果说明已经接在整间预约上。engineer01 密码与其他账号相同。结果先写在本机。要两边共用，双击「初始化实验记录仓库.bat」，填一个私有 GitHub 地址。令牌不要写进文件。大文件上云只留了接口。
+演示视频、Token 用量和 AI 辅助说明还需另附。12 月 13 日之前提交。

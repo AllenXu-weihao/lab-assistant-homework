@@ -1,0 +1,4 @@
+backend/data/
+backend/target/
+deploy/results.local.ps1
+frontend/node_modules/
